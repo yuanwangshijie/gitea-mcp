@@ -1,0 +1,32 @@
+{
+  "name": "@yuanwangshijie/gitea-mcp",
+  "version": "1.13.0",
+  "description": "npx wrapper for the official Gitea MCP Server (gitea.com/gitea/gitea-mcp)",
+  "type": "module",
+  "bin": {
+    "gitea-mcp": "bin/gitea-mcp.js"
+  },
+  "files": [
+    "bin",
+    "vendor",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "prepublishOnly": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "gitea",
+    "gitea-mcp"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
