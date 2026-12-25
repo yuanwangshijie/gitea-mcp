@@ -23,6 +23,14 @@
     "gitea-mcp"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuanwangshijie/gitea-mcp.git"
+  },
+  "homepage": "https://github.com/yuanwangshijie/gitea-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/yuanwangshijie/gitea-mcp/issues"
+  },
   "engines": {
     "node": ">=18.17"
   },
