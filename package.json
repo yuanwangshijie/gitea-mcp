@@ -1,6 +1,6 @@
 {
   "name": "@yuanwangshijie/gitea-mcp",
-  "version": "1.13.0",
+  "version": "1.13.1",
   "description": "npx wrapper for the official Gitea MCP Server (gitea.com/gitea/gitea-mcp)",
   "type": "module",
   "bin": {
